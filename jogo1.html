@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Jogo - Segunda Guerra Mundial</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+    text-align: center;
+}
+
+h1 {
+    margin: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+/* imagens */
+.imagens {
+    width: 45%;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.imagens img {
+    width: 100%;
+    cursor: grab;
+}
+
+/* áreas de resposta */
+.alvos {
+    width: 45%;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.alvo {
+    border: 2px dashed #999;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    background: white;
+}
+
+.correto {
+    background: #2ecc71;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Arraste para o nome correto</h1>
+
+<div class="container">
+
+<!-- IMAGENS -->
+<div class="imagens">
+<img src="img (1).png" draggable="true" id="paraquedista">
+<img src="img (2).png" draggable="true" id="medalha">
+<img src="img (3).png" draggable="true" id="propaganda">
+<img src="img (4).png" draggable="true" id="fabrica">
+<img src="img (5).png" draggable="true" id="bombardeio">
+<img src="img (6).png" draggable="true" id="ruinas">
+<img src="img (7).png" draggable="true" id="jipe">
+<img src="img (8).png" draggable="true" id="refugiados">
+<img src="img (9).png" draggable="true" id="racao">
+<img src="img (10).png" draggable="true" id="arame">
+<img src="img (11).png" draggable="true" id="ruinas2">
+<img src="img (12).png" draggable="true" id="memorial">
+<img src="img (13).png" draggable="true" id="bomba">
+<img src="img (14).png" draggable="true" id="tanque">
+<img src="img (15).png" draggable="true" id="soldado">
+<img src="img (16).png" draggable="true" id="aviao">
+<img src="img (17).png" draggable="true" id="navio">
+<img src="img (18).png" draggable="true" id="mascara">
+<img src="img (19).png" draggable="true" id="defesa">
+<img src="img (20).png" draggable="true" id="canhao">
+<img src="img (21).png" draggable="true" id="capacete">
+<img src="img (22).png" draggable="true" id="radio">
+<img src="img (23).png" draggable="true" id="mapa">
+<img src="img (24).png" draggable="true" id="desembarque">
+<img src="img (25).png" draggable="true" id="paz">
+<img src="img (26).png" draggable="true" id="combate">
+<img src="img (27).png" draggable="true" id="submarino">
+<img src="img (28).png" draggable="true" id="documentos">
+<img src="img (29).png" draggable="true" id="luzes">
+<img src="img (30).png" draggable="true" id="obstaculos">
+<img src="img (31).png" draggable="true" id="piloto">
+<img src="img (32).png" draggable="true" id="municao">
+<img src="img (33).png" draggable="true" id="bandeira">
+<img src="img (34).png" draggable="true" id="jornal">
+<img src="img (35).png" draggable="true" id="codigo">
+<img src="img (36).png" draggable="true" id="ancora">
+</div>
+
+<!-- ALVOS -->
+<div class="alvos">
+
+<div class="alvo" data-id="paraquedista">Paraquedista</div>
+<div class="alvo" data-id="medalha">Medalha</div>
+<div class="alvo" data-id="propaganda">Propaganda</div>
+<div class="alvo" data-id="fabrica">Fábrica</div>
+<div class="alvo" data-id="bombardeio">Bombardeio</div>
+<div class="alvo" data-id="ruinas">Ruínas</div>
+<div class="alvo" data-id="jipe">Jipe</div>
+<div class="alvo" data-id="refugiados">Refugiados</div>
+<div class="alvo" data-id="racao">Ração</div>
+<div class="alvo" data-id="arame">Arame</div>
+<div class="alvo" data-id="ruinas2">Ruínas</div>
+<div class="alvo" data-id="memorial">Memorial</div>
+<div class="alvo" data-id="bomba">Bomba</div>
+<div class="alvo" data-id="tanque">Tanque</div>
+<div class="alvo" data-id="soldado">Soldado</div>
+<div class="alvo" data-id="aviao">Avião</div>
+<div class="alvo" data-id="navio">Navio</div>
+<div class="alvo" data-id="mascara">Máscara</div>
+<div class="alvo" data-id="defesa">Defesa</div>
+<div class="alvo" data-id="canhao">Canhão</div>
+<div class="alvo" data-id="capacete">Capacete</div>
+<div class="alvo" data-id="radio">Rádio</div>
+<div class="alvo" data-id="mapa">Mapa</div>
+<div class="alvo" data-id="desembarque">Desembarque</div>
+<div class="alvo" data-id="paz">Paz</div>
+<div class="alvo" data-id="combate">Combate</div>
+<div class="alvo" data-id="submarino">Submarino</div>
+<div class="alvo" data-id="documentos">Documentos</div>
+<div class="alvo" data-id="luzes">Luzes</div>
+<div class="alvo" data-id="obstaculos">Obstáculos</div>
+<div class="alvo" data-id="piloto">Piloto</div>
+<div class="alvo" data-id="municao">Munição</div>
+<div class="alvo" data-id="bandeira">Bandeira</div>
+<div class="alvo" data-id="jornal">Jornal</div>
+<div class="alvo" data-id="codigo">Código</div>
+<div class="alvo" data-id="ancora">Âncora</div>
+
+</div>
+
+</div>
+
+<script>
+
+let arrastado = null;
+
+document.querySelectorAll("img").forEach(img => {
+    img.addEventListener("dragstart", e => {
+        arrastado = e.target.id;
+    });
+});
+
+document.querySelectorAll(".alvo").forEach(alvo => {
+    alvo.addEventListener("dragover", e => e.preventDefault());
+
+    alvo.addEventListener("drop", e => {
+        if (arrastado === alvo.dataset.id) {
+            alvo.classList.add("correto");
+            alvo.innerHTML = alvo.innerHTML;
+            falar(alvo.innerText);
+        }
+    });
+});
+
+function falar(texto) {
+    let msg = new SpeechSynthesisUtterance(texto);
+    msg.lang = "pt-BR";
+    speechSynthesis.speak(msg);
+}
+
+</script>
+
+</body>
+</html>
